@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U.E. Cascada Génesis — Pasión en el Aprendizaje</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">G</div>
+            <div class="preloader-bar"><div class="preloader-fill"></div></div>
+            <p class="preloader-text">Cascada Génesis</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <span class="nav-logo-icon">G</span>
+                <span class="nav-logo-text">Cascada Génesis</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#genesis" class="nav-link" data-text="Inicio">Inicio</a>
+                <a href="#mision-vision" class="nav-link" data-text="Misión y Visión">Misión y Visión</a>
+                <a href="#metodologia" class="nav-link" data-text="Metodología">Metodología</a>
+                <a href="#afterschool" class="nav-link" data-text="After School">After School</a>
+                <a href="#contacto" class="nav-link" data-text="Contacto">Contacto</a>
+            </div>
+            <a href="https://calendly.com/uecgenesisvalencia/30min" target="_blank" class="nav-cta">Agendar Visita</a>
+            <button class="nav-burger" id="navBurger" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#genesis" class="mobile-link">Inicio</a>
+            <a href="#mision-vision" class="mobile-link">Misión y Visión</a>
+            <a href="#metodologia" class="mobile-link">Metodología</a>
+            <a href="#afterschool" class="mobile-link">After School</a>
+            <a href="#contacto" class="mobile-link">Contacto</a>
+            <a href="https://calendly.com/uecgenesisvalencia/30min" target="_blank" class="mobile-cta">Agendar Visita</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient-1"></div>
+            <div class="hero-gradient-2"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-dot"></span>
+                19 años formando el futuro
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" style="--delay: 0.1s">We Pursue</span>
+                <span class="title-line title-outline reveal-up" style="--delay: 0.2s">Passion</span>
+                <span class="title-line reveal-up" style="--delay: 0.3s">in Learning</span>
+                <span class="title-line title-3d reveal-up" style="--delay: 0.4s">and Live with Purpose</span>
+            </h1>
+            <p class="hero-subtitle reveal-up" style="--delay: 0.4s">
+                Educación integral con valores cristianos, metodología vanguardista y atención personalizada que potencia las cualidades únicas de cada alumno.
+            </p>
+            <div class="hero-actions reveal-up" style="--delay: 0.5s">
+                <a href="https://calendly.com/uecgenesisvalencia/30min" target="_blank" class="btn btn-primary">
+                    <span>Agendar Visita</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#genesis" class="btn btn-ghost">
+                    <span>Descubre Génesis</span>
+                </a>
+            </div>
+            <div class="hero-scroll reveal-up" style="--delay: 0.7s">
+                <div class="scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat reveal-up" style="--delay: 0.6s">
+                <span class="stat-number" data-count="19">0</span>
+                <span class="stat-label">Años de experiencia</span>
+            </div>
+            <div class="stat reveal-up" style="--delay: 0.7s">
+                <span class="stat-number" data-count="8">0</span>
+                <span class="stat-label">Inteligencias múltiples</span>
+            </div>
+            <div class="stat reveal-up" style="--delay: 0.8s">
+                <span class="stat-number" data-count="3">0</span>
+                <span class="stat-label">Programas After School</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiénes Somos (Senior Design) -->
+    <section class="section section-quienes" id="genesis">
+        <div class="quienes-bg-text">2005</div>
+        <div class="container">
+            <div class="quienes-grid-senior">
+                <div class="quienes-image-senior reveal-up">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80" alt="Educación Génesis">
+                        <div class="image-overlay-gradient"></div>
+                    </div>
+                </div>
+                <div class="quienes-content-senior reveal-up" style="--delay: 0.2s">
+                    <div class="glass-card">
+                        <span class="section-tag">Nuestra Historia</span>
+                        <h2 class="section-title">¿Quiénes Somos?</h2>
+                        <div class="quienes-text">
+                            <p>La <strong>U.E. Cascada Génesis</strong> nace en el año 2005 bajo la premisa de ofrecer una alternativa educativa de excelencia en Valencia. Desde nuestros inicios, nos hemos dedicado a formar niños y jóvenes íntegros, con un equilibrio entre el desarrollo académico de vanguardia y los valores cristianos fundamentales.</p>
+                            <p>Nuestra trayectoria de 19 años nos avala como una institución comprometida con la innovación pedagógica, implementando el modelo PCS y potenciando las 8 inteligencias múltiples de cada estudiante en un ambiente de respeto, amor y propósito.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="quienes-verse-senior reveal-up" style="--delay: 0.3s">
+                <div class="verse-box">
+                    <p class="verse-text typewriter" data-text="Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él."></p>
+                    <span class="verse-ref">Proverbios 22:6</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta Pedagógica -->
+    <section class="section section-genesis">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Sobre nosotros</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    Ejes de nuestra<br>
+                    <span class="text-gradient">Propuesta Pedagógica</span>
+                </h2>
+            </div>
+            <div class="genesis-grid">
+                <div class="genesis-card reveal-up" style="--delay: 0.1s">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2"/><path d="M24 14v10l7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>19 años de experiencia</h3>
+                    <p>Formando niños y jóvenes con una educación que va más allá de la adquisición de conocimientos.</p>
+                </div>
+                <div class="genesis-card reveal-up" style="--delay: 0.2s">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M24 4l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Desarrollo integral</h3>
+                    <p>Promovemos valores cristianos, habilidades comunicativas, sociales, emocionales y pensamiento crítico.</p>
+                </div>
+                <div class="genesis-card reveal-up" style="--delay: 0.3s">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Atención personalizada</h3>
+                    <p>Reconocemos y potenciamos las cualidades únicas de cada alumno en un entorno de atención individualizada.</p>
+                </div>
+                <div class="genesis-card reveal-up" style="--delay: 0.4s">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="18" r="8" stroke="currentColor" stroke-width="2"/><path d="M10 40c0-8 6-14 14-14s14 6 14 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Competencias tecnológicas</h3>
+                    <p>Programación, robótica, pensamiento computacional y plataformas digitales para el siglo XXI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta Pedagógica -->
+    <section class="section section-pedagogy" id="pedagogia">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Nuestra propuesta</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    Propuesta<br>
+                    <span class="text-gradient">Pedagógica</span>
+                </h2>
+            </div>
+            <div class="pedagogy-cards">
+                <div class="ped-card reveal-up" style="--delay: 0.1s">
+                    <div class="ped-number">01</div>
+                    <h3>Atención Personalizada</h3>
+                    <p>Cada estudiante es un ser único. Implementamos un modelo que prioriza la atención individualizada, permitiendo que los docentes potencien las habilidades particulares de cada alumno.</p>
+                    <div class="ped-tags">
+                        <span>Metodologías activas</span>
+                        <span>Estilos de aprendizaje</span>
+                    </div>
+                </div>
+                <div class="ped-card reveal-up" style="--delay: 0.2s">
+                    <div class="ped-number">02</div>
+                    <h3>Inteligencias Múltiples</h3>
+                    <p>Inspirados en Howard Gardner, diseñamos actividades que desarrollan: lingüística, lógico-matemática, espacial, kinestésica, musical, interpersonal, intrapersonal y naturalista.</p>
+                    <div class="ped-tags">
+                        <span>8 inteligencias</span>
+                        <span>Aprendizaje versátil</span>
+                    </div>
+                </div>
+                <div class="ped-card reveal-up" style="--delay: 0.3s">
+                    <div class="ped-number">03</div>
+                    <h3>Inglés como Segunda Lengua</h3>
+                    <p>Desde los primeros niveles, nuestros estudiantes adquieren un dominio sólido del inglés con un método que combina clases formales, actividades lúdicas, inmersión y proyectos colaborativos.</p>
+                    <div class="ped-tags">
+                        <span>Inmersión total</span>
+                        <span>Comunicación efectiva</span>
+                    </div>
+                </div>
+                <div class="ped-card reveal-up" style="--delay: 0.4s">
+                    <div class="ped-number">04</div>
+                    <h3>Programas Internacionales</h3>
+                    <p>Pensamiento crítico, ABP, comprensión intercultural, aulas invertidas, plan lector, educación STEAM y plataformas digitales de última generación.</p>
+                    <div class="ped-tags">
+                        <span>STEAM</span>
+                        <span>Global</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Misión y Visión -->
+    <section class="section section-mision" id="mision-vision">
+        <div class="container">
+            <div class="mision-grid">
+                <div class="mision-block reveal-up">
+                    <div class="mision-icon">
+                        <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="32" r="18" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="32" r="8" fill="currentColor" opacity="0.3"/><circle cx="32" cy="32" r="3" fill="currentColor"/></svg>
+                    </div>
+                    <span class="mision-label">Misión</span>
+                    <p>Brindar una educación innovadora e individualizada, basada en enfoques participativos, constructivistas y socioemocionales, que involucre a estudiantes, docentes, padres y comunidad. Promovemos el desarrollo de habilidades cognitivas, emocionales y sociales mediante metodologías activas, tecnologías digitales y la integración de valores cristianos.</p>
+                </div>
+                <div class="mision-divider reveal-up">
+                    <div class="divider-line"></div>
+                    <div class="divider-diamond">◆</div>
+                    <div class="divider-line"></div>
+                </div>
+                <div class="mision-block reveal-up" style="--delay: 0.2s">
+                    <div class="mision-icon">
+                        <svg viewBox="0 0 64 64" fill="none"><path d="M32 4L38 24H60L42 36L48 56L32 44L16 56L22 36L4 24H26L32 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="32" r="8" fill="currentColor" opacity="0.2"/></svg>
+                    </div>
+                    <span class="mision-label">Visión</span>
+                    <p>Ser una institución educativa líder que, a través de una pedagogía participativa, constructivista y socioemocional, forme personas críticas, creativas, responsables y emocionalmente equilibradas, capaces de afrontar los retos de un mundo globalizado y digital, promoviendo el desarrollo integral y la implementación de los valores cristianos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodología PCS -->
+    <section class="section section-pcs" id="metodologia">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Metodología</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    PCS<br>
+                    <span class="text-gradient">Pedagogía Participativa, Constructivista<br>y Socioemocional</span>
+                </h2>
+            </div>
+            <div class="pcs-visual">
+                <div class="pcs-center reveal-scale">
+                    <div class="pcs-hex">
+                        <span>PCS</span>
+                    </div>
+                </div>
+                <div class="pcs-orbit">
+                    <div class="pcs-item reveal-up" style="--delay: 0.2s">
+                        <div class="pcs-item-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><path d="M20 5v15l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <h4>Construyendo el conocimiento</h4>
+                        <p>Fomentamos que los niños construyan su propio conocimiento a través de experiencias significativas y actividades prácticas.</p>
+                    </div>
+                    <div class="pcs-item reveal-up" style="--delay: 0.3s">
+                        <div class="pcs-item-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><path d="M20 8c-6 0-12 5-12 12s12 16 12 16 12-9 12-16-6-12-12-12z" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="19" r="4" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <h4>Desarrollo socioemocional</h4>
+                        <p>Ayudamos a gestionar emociones, desarrollar habilidades sociales y fortalecer la autoestima para el bienestar y éxito.</p>
+                    </div>
+                    <div class="pcs-item reveal-up" style="--delay: 0.4s">
+                        <div class="pcs-item-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><rect x="5" y="8" width="30" height="22" rx="3" stroke="currentColor" stroke-width="2"/><path d="M15 35h10M20 30v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 16h16M12 21h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h4>Innovación tecnológica</h4>
+                        <p>Recursos innovadores y plataformas digitales para un aprendizaje interactivo, colaborativo y adaptado al siglo XXI.</p>
+                    </div>
+                    <div class="pcs-item reveal-up" style="--delay: 0.5s">
+                        <div class="pcs-item-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><circle cx="14" cy="16" r="5" stroke="currentColor" stroke-width="2"/><circle cx="26" cy="16" r="5" stroke="currentColor" stroke-width="2"/><path d="M5 32c0-5 4-9 9-9s9 4 9 9M17 32c0-5 4-9 9-9s9 4 9 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h4>Participación activa</h4>
+                        <p>Involucramos a padres, comunidades y estudiantes en un ambiente de colaboración, respeto y responsabilidad compartida.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilares -->
+    <section class="section section-pilares" id="pilares">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Nuestros pilares</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    Pilares de la<br>
+                    <span class="text-gradient">Educación Génesis</span>
+                </h2>
+            </div>
+            <div class="pilares-grid">
+                <div class="pilar-card reveal-up" style="--delay: 0.1s">
+                    <div class="pilar-visual">
+                        <div class="pilar-cross">✝</div>
+                    </div>
+                    <h3>Formación en Valores Cristianos</h3>
+                    <p>Empatía, honestidad, solidaridad, responsabilidad, respeto, gratitud, fe y obediencia. Virtudes integradas en la vida escolar.</p>
+                    <div class="pilar-values">
+                        <span>Empatía</span><span>Honestidad</span><span>Solidaridad</span>
+                        <span>Responsabilidad</span><span>Respeto</span><span>Gratitud</span>
+                    </div>
+                </div>
+                <div class="pilar-card reveal-up" style="--delay: 0.2s">
+                    <div class="pilar-visual">
+                        <div class="pilar-tech">
+                            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="6" width="32" height="24" rx="4" stroke="currentColor" stroke-width="2"/><path d="M18 38h12M24 30v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 16l6 4-6 4M26 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                    <h3>Competencias Tecnológicas</h3>
+                    <p>Programación, robótica, pensamiento computacional y habilidades digitales esenciales para el siglo XXI.</p>
+                    <div class="pilar-values">
+                        <span>Programación</span><span>Robótica</span><span>STEAM</span>
+                        <span>Pensamiento computacional</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- After School -->
+    <section class="section section-afterschool" id="afterschool">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Extracurriculares</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    After School<br>
+                    <span class="text-gradient">El talento no tiene horario</span>
+                </h2>
+                <p class="section-desc reveal-up" style="--delay: 0.2s">
+                    Sabemos que el aprendizaje no termina al sonar el timbre. Un espacio donde el talento, el bienestar y la creatividad son los protagonistas.
+                </p>
+            </div>
+            <div class="as-cards">
+                <div class="as-card reveal-up" style="--delay: 0.1s">
+                    <div class="as-icon-wrap">
+                        <div class="as-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6c-2 0-4 2-4 4v20c-2-2-6-2-8 0s0 6 2 8c2 1 4 1 6 0l4-4 4 4c2 1 4 1 6 0 2-2 2-6 0-8-2-2-6-2-8 0V10c0-2-2-4-4-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                    <h3>English Club</h3>
+                    <p>¡Hablar inglés nunca fue tan divertido! A través de dinámicas comunicativas y juegos, reforzamos el idioma de manera natural y efectiva.</p>
+                    <div class="as-tag">Comunicación</div>
+                </div>
+                <div class="as-card as-card-featured reveal-up" style="--delay: 0.2s">
+                    <div class="as-icon-wrap">
+                        <div class="as-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8v4M24 36v4M8 24h4M36 24h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 14l3 3M31 31l3 3M14 34l3-3M31 17l3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="3" fill="currentColor" opacity="0.3"/></svg>
+                        </div>
+                    </div>
+                    <h3>Academia de Música</h3>
+                    <p>Despertamos la sensibilidad artística. Desde la teoría hasta la práctica instrumental, fomentamos la disciplina y la expresión emocional.</p>
+                    <div class="as-tag">Arte & Expresión</div>
+                </div>
+                <div class="as-card reveal-up" style="--delay: 0.3s">
+                    <div class="as-icon-wrap">
+                        <div class="as-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><path d="M24 10c-8 0-14 6-14 14s14 18 14 18 14-10 14-18-6-14-14-14z" stroke="currentColor" stroke-width="2"/><path d="M18 22s2 4 6 4 6-4 6-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="19" cy="19" r="1.5" fill="currentColor"/><circle cx="29" cy="19" r="1.5" fill="currentColor"/></svg>
+                        </div>
+                    </div>
+                    <h3>Apoyo Psicopedagógico</h3>
+                    <p>Acompañamiento para fortalecer hábitos de estudio, trabajar el lenguaje, mejorar la concentración y superar retos académicos.</p>
+                    <div class="as-tag">Bienestar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compromiso -->
+    <section class="section section-compromiso" id="compromiso">
+        <div class="container">
+            <div class="compromiso-content reveal-up">
+                <div class="compromiso-quote">"</div>
+                <h2>Nuestro Compromiso</h2>
+                <p>En U.E. Cascada Génesis, nos comprometemos a acompañar a cada alumno en su proceso de crecimiento, brindándoles una educación de calidad, basada en valores cristianos y metodologías vanguardistas, que fomenten su desarrollo integral, su pensamiento crítico y su preparación para los desafíos del mundo moderno.</p>
+                <div class="compromiso-slogan">
+                    <span class="slogan-en">We Pursue Passion in Learning and Live with Purpose</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section-contacto" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Contáctanos</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    ¿Listo para ser<br>
+                    <span class="text-gradient">parte de Génesis?</span>
+                </h2>
+            </div>
+            <div class="contacto-grid">
+                <div class="contacto-info reveal-up" style="--delay: 0.1s">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Urbanización Las Acacias, Av 97 calle 128 casa 128-A8</p>
+                            <p class="contact-ref">A pocos metros del parque Peñalver, antigua escuela de música Echeverría Lozano</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+58 412-7417320</p>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://instagram.com/uecgenesisvalencia" target="_blank" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                            <span>@uecgenesisvalencia</span>
+                        </a>
+                        <a href="https://tiktok.com/@colegio.gnesis8" target="_blank" class="social-link" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.44v-7.15a8.16 8.16 0 005.58 2.2V11.2a4.85 4.85 0 01-3.77-1.74V6.69h3.77z"/></svg>
+                            <span>@colegio.gnesis8</span>
+                        </a>
+                        <a href="https://youtube.com/@UnidadEducativaCascadaGenesis" target="_blank" class="social-link" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.4 19.6C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 001.94-2A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="currentColor" stroke="none"/></svg>
+                            <span>Unidad Educativa Cascada Génesis</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contacto-cta reveal-up" style="--delay: 0.2s">
+                    <div class="cta-card">
+                        <div class="cta-glow"></div>
+                        <h3>Agenda tu visita</h3>
+                        <p>Conoce nuestras instalaciones, metodología y el ambiente que hace de Génesis un lugar único para el crecimiento de tu hijo.</p>
+                        <a href="https://calendly.com/uecgenesisvalencia/30min" target="_blank" class="btn btn-primary btn-lg">
+                            <span>Reservar cita</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">G</span>
+                        <span>U.E. Cascada Génesis</span>
+                    </div>
+                    <p class="footer-tagline">We Pursue Passion in Learning and Live with Purpose</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#genesis">Inicio</a>
+                    <a href="#mision-vision">Misión y Visión</a>
+                    <a href="#metodologia">Metodología</a>
+                    <a href="#afterschool">After School</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 U.E. Cascada Génesis. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/584144312456" class="whatsapp-float" target="_blank" aria-label="Contacto por WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.284l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.768-5.764-5.768zm3.393 8.234c-.147.415-.852.793-1.181.842-.329.049-.661.082-1.042-.057-.272-.099-1.21-.422-2.305-1.398-.853-.761-1.428-1.7-1.595-1.986-.167-.286-.018-.441.125-.583.129-.129.286-.335.43-.502.143-.167.19-.286.286-.476.095-.19.048-.357-.024-.5-.071-.143-.643-1.547-.881-2.119-.232-.556-.467-.481-.643-.49-.164-.008-.354-.01-.545-.01s-.5.071-.761.357c-.262.286-1 1.001-1 2.43s1.048 2.809 1.19 3c.143.19 2.063 3.149 4.995 4.417.698.302 1.243.482 1.667.616.7.223 1.338.192 1.843.117.563-.083 1.733-.707 1.976-1.39.243-.683.243-1.267.171-1.39-.071-.123-.262-.19-.548-.334z"/></svg>
+    </a>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
